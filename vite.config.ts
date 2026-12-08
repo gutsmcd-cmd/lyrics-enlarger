@@ -9,11 +9,11 @@ export default defineConfig({
       includeAssets: ['favicon.svg', 'icons/*.png'],
       manifest: {
         id: '/deka-moji/',
-        name: 'でか文字',
-        short_name: 'でか文字',
+        name: 'Lyrics Enlarger',
+        short_name: 'Lyrics Enlarger',
         description:
-          '歌詞を大きく印刷する。無料・広告なし・ログイン不要・オフライン。Big lyric posters. Free, no ads, no login, offline.',
-        lang: 'ja',
+          'Big lyric posters. Free, no ads, no login, offline.',
+        lang: 'en',
         theme_color: '#1A1714',
         background_color: '#F6F1E3',
         display: 'standalone',

@@ -20,7 +20,7 @@ interface State {
   lyrics: string;
 }
 
-let state: State = { lang: 'ja', lyrics: '' };
+let state: State = { lang: 'en', lyrics: '' };
 let layout: LayoutId = 'banner';
 let t: Dict = dicts.ja;
 let saveFailed = false;
@@ -50,7 +50,7 @@ function isLang(v: unknown): v is Lang {
 function normalize(raw: unknown): State {
   const o = raw && typeof raw === 'object' ? (raw as {[key: string]: unknown}) : {};
   return {
-    lang: isLang(o.lang) ? o.lang : 'ja',
+    lang: isLang(o.lang) ? o.lang : 'en',
     lyrics: typeof o.lyrics === 'string' ? o.lyrics : '',
   };
 }
