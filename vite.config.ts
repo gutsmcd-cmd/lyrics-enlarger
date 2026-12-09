@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'icons/*.png'],
       manifest: {
-        id: '/deka-moji/',
+        id: '/lyrics-enlarger/',
         name: 'Lyrics Enlarger',
         short_name: 'Lyrics Enlarger',
         description:
